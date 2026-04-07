@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Server Regels</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1f1f1f;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #1c1c1c;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            background-color: #292929;
+        }
+
+        .content {
+            display: none;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Server Regels Overzicht
+</header>
+
+<div class="container">
+
+    <div class="card" onclick="toggle(this)">
+        <h3>1. Algemene Regels</h3>
+        <div class="content">
+            - Respecteer iedereen<br>
+            - Geen toxic gedrag<br>
+            - Luister naar staff
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>2. Roleplay Regels</h3>
+        <div class="content">
+            - Blijf in character<br>
+            - Geen fail RP<br>
+            - Realistisch handelen
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>3. Politie Regels</h3>
+        <div class="content">
+            - Volg protocollen<br>
+            - Geen abuse van macht
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>4. Criminele Regels</h3>
+        <div class="content">
+            - Geen random shootings<br>
+            - Overvallen met RP
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>5. Voertuigen</h3>
+        <div class="content">
+            - Realistisch rijden<br>
+            - Geen VDM
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>6. Chat & Communicatie</h3>
+        <div class="content">
+            - Geen spam<br>
+            - Geen reclame
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>7. Staff Regels</h3>
+        <div class="content">
+            - Staff heeft laatste woord<br>
+            - Respecteer beslissingen
+        </div>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>8. Straffen</h3>
+        <div class="content">
+            - Warns<br>
+            - Tijdelijke bans<br>
+            - Permanente bans
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function toggle(element) {
+        const content = element.querySelector(".content");
+        content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
